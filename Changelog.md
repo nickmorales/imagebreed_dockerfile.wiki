@@ -1,3 +1,13 @@
+# V1.6
+
+### Major code changes
+* Can upload Tassel5 HDF5 genotype data (.h5). Adds Tassel 5 as a dependency to system.
+* Model for GBLUP using Sommer
+
+### Requirements for upgrading from V1.5
+* Database patch: 00130/AddSommerAnalysisCvterms.pm
+* Database ontology update: ontology/cxgn_statistics.obo
+
 # V1.5
 
 ### Major code changes
