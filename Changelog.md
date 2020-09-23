@@ -3,6 +3,7 @@
 ### Major code changes
 * Can upload Tassel5 HDF5 genotype data (.h5). Adds Tassel 5 as a dependency to system.
 * Model for GBLUP using Sommer
+* R version now 3.6.3, so all R packages were updated
 
 ### Requirements for upgrading from V1.5
 * Database patch: 00130/AddSommerAnalysisCvterms.pm
