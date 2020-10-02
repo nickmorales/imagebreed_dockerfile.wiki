@@ -1,3 +1,12 @@
+# V1.7
+
+### Minor code changes
+* Incremental Bug Fixes
+
+### Requirements for upgrading from V1.6
+* Database patch: 00129/FixPhenomeGenotypingTable.pm
+* Database ontology update: ontology/cxgn_statistics.obo
+
 # V1.6
 
 ### Major code changes
