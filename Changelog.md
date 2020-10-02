@@ -1,7 +1,7 @@
 # V1.7
 
-### Minor code changes
-* Incremental Bug Fixes
+### Major code changes
+* Aerial image models can use pedigree + genetic relationship matrix
 
 ### Requirements for upgrading from V1.6
 * Database patch: 00129/FixPhenomeGenotypingTable.pm
