@@ -1,3 +1,8 @@
+# V1.8
+
+### Major code changes
+* NIRS upload now uses R [waves package](https://www.biorxiv.org/content/10.1101/2020.09.18.278549v1) to aggregate spectra. NIRS spectra can be trained against phenotypes in the database, and the trained model can be used to predict the phenotype for new samples with spectra.
+
 # V1.7
 
 ### Major code changes
