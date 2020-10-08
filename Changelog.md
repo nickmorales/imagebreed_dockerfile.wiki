@@ -12,8 +12,8 @@
 * Aerial image models can use pedigree + genetic relationship matrix
 
 #### Persistent Database Requirements for upgrading from V1.6
-* Database patch: 00129/FixPhenomeGenotypingTable.pm
-* Database ontology update: ontology/cxgn_statistics.obo
+* Database patch: sgn/db/00129/FixPhenomeGenotypingTable.pm
+* Database SGNSTAT ontology update: sgn/ontology/cxgn_statistics.obo
 
 # V1.6
 
@@ -23,8 +23,8 @@
 * R version now 3.6.3, so all R packages were updated
 
 #### Persistent Database Requirements for upgrading from V1.5
-* Database patch: 00130/AddSommerAnalysisCvterms.pm
-* Database ontology update: ontology/cxgn_statistics.obo
+* Database patch: sgn/db/00130/AddSommerAnalysisCvterms.pm
+* Database SGNSTAT ontology update: sgn/ontology/cxgn_statistics.obo
 
 # V1.5
 
@@ -34,9 +34,9 @@
 * Compute and save precipitation sum from planting date to aerial imaging event date. Similar to growing degree day (GDD) calculation.
 
 #### Persistent Database Requirements for upgrading from V1.4
-* Database patch: 00129/AddFamilynameRelatedCvterms.pm
-* Database patch: 00130/AddAveragePrecipitationSumCvterms.pm
-* Database ontology update: ontology/cxgn_statistics.obo
+* Database patch: sgn/db/00129/AddFamilynameRelatedCvterms.pm
+* Database patch: sgn/db/00130/AddAveragePrecipitationSumCvterms.pm
+* Database SGNSTAT ontology update: sgn/ontology/cxgn_statistics.obo
 
 # V1.4
 
@@ -44,5 +44,5 @@
 * Adds models for computing genetic and temporal effects from Legendre polynomial random regressions.
 
 #### Persistent Database Requirements for upgrading from V1.3
-* Database patch: 00129/AddAIREMLf90AndSommerModelCvterms.pm
-* Database ontology update: ontology/cxgn_statistics.obo
+* Database patch: sgn/db/00129/AddAIREMLf90AndSommerModelCvterms.pm
+* Database SGNSTAT ontology update: sgn/ontology/cxgn_statistics.obo
