@@ -3,12 +3,15 @@
 ### Major code changes
 * NIRS upload now uses R [waves package](https://www.biorxiv.org/content/10.1101/2020.09.18.278549v1) to aggregate spectra. NIRS spectra can be trained against phenotypes in the database, and the trained model can be used to predict the phenotype for new samples with spectra.
 
+#### Persistent Database Requirements for upgrading from V1.7
+* None
+
 # V1.7
 
 ### Major code changes
 * Aerial image models can use pedigree + genetic relationship matrix
 
-### Requirements for upgrading from V1.6
+#### Persistent Database Requirements for upgrading from V1.6
 * Database patch: 00129/FixPhenomeGenotypingTable.pm
 * Database ontology update: ontology/cxgn_statistics.obo
 
@@ -19,7 +22,7 @@
 * Model for GBLUP using Sommer
 * R version now 3.6.3, so all R packages were updated
 
-### Requirements for upgrading from V1.5
+#### Persistent Database Requirements for upgrading from V1.5
 * Database patch: 00130/AddSommerAnalysisCvterms.pm
 * Database ontology update: ontology/cxgn_statistics.obo
 
@@ -30,7 +33,7 @@
 * Compute and save numerical derivatives of phenotypes across rows and columns
 * Compute and save precipitation sum from planting date to aerial imaging event date. Similar to growing degree day (GDD) calculation.
 
-### Requirements for upgrading from V1.4
+#### Persistent Database Requirements for upgrading from V1.4
 * Database patch: 00129/AddFamilynameRelatedCvterms.pm
 * Database patch: 00130/AddAveragePrecipitationSumCvterms.pm
 * Database ontology update: ontology/cxgn_statistics.obo
@@ -40,6 +43,6 @@
 ### Major code changes
 * Adds models for computing genetic and temporal effects from Legendre polynomial random regressions.
 
-### Requirements for upgrading from V1.3
+#### Persistent Database Requirements for upgrading from V1.3
 * Database patch: 00129/AddAIREMLf90AndSommerModelCvterms.pm
 * Database ontology update: ontology/cxgn_statistics.obo
