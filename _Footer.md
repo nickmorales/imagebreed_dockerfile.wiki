@@ -1,1 +1,1 @@
-Please [support](https://patreon.com/nmorales) if you find this open-source software useful!
+Please [support me](https://patreon.com/nmorales) if you find this open-source software useful!
