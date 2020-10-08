@@ -9,7 +9,7 @@
 # V1.7
 
 ### Major code changes
-* Aerial image models can use pedigree + genetic relationship matrix
+* Aerial image models can use pedigree + genomic relationship matrix
 
 #### Persistent Database Requirements for upgrading from V1.6
 * Database patch: sgn/db/00129/FixPhenomeGenotypingTable.pm
