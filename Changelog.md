@@ -1,3 +1,14 @@
+# V1.9
+
+### Major code changes
+* Product profiles can be defined for breeding programs
+* Residuals from drone imagery analyses can be saved
+* Seedlot bug was fixed
+
+#### Persistent Database Requirements for upgrading from V1.8
+* Database patch: sgn/db/00131/AddProductProfileCvterm.pm
+* Database SGNSTAT ontology update: sgn/ontology/cxgn_statistics.obo
+
 # V1.8
 
 ### Major code changes
