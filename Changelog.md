@@ -1,3 +1,12 @@
+# V1.10
+
+### Major code changes
+* Properties for accessions can be defined in the configuration file and used when uploading accessions in a file.
+* The genotype data upload will check marker information if data is uploaded under the same genotyping protocol (e.g. the reference, alternate, position, info, format, etc. are checked for consistency).
+
+#### Persistent Database Requirements for upgrading from V1.9
+* Database SGNSTAT ontology update: sgn/ontology/cxgn_statistics.obo
+
 # V1.9
 
 ### Major code changes
