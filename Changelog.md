@@ -5,7 +5,7 @@
 * The genotype data upload will check marker information if data is uploaded under the same genotyping protocol (e.g. the reference, alternate, position, info, format, etc. are checked for consistency).
 
 #### Persistent Database Requirements for upgrading from V1.9
-* Database SGNSTAT ontology update: sgn/ontology/cxgn_statistics.obo
+* None
 
 # V1.9
 
