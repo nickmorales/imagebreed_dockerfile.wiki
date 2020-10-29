@@ -3,7 +3,6 @@
 ### Major code changes
 * Export genotyping plates to Vendors.
 * Fixes aerial imaging event processing for multi-spectral MicaSense when using ground control points.
-* GGE analyses and stability of phenotypes across locations.
 
 #### Persistent Database Requirements for upgrading from V1.10
 * Database patch: sgn/db/00130/AddVendorOrderIDProjectProp.pm
