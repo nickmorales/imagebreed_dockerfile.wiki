@@ -1,3 +1,14 @@
+# V1.11
+
+### Major code changes
+* Export genotyping plates to Vendors.
+* Fixes aerial imaging event processing for multi-spectral MicaSense when using ground control points.
+
+#### Persistent Database Requirements for upgrading from V1.10
+* Database patch: sgn/db/00130/AddVendorOrderIDProjectProp.pm
+* Database patch: sgn/db/00131/AddMixedModelProtocol.pm
+* Database SGNSTAT ontology update: sgn/ontology/cxgn_statistics.obo
+
 # V1.10
 
 ### Major code changes
