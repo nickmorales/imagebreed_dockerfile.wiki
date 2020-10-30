@@ -1,7 +1,7 @@
 # V1.11
 
 ### Major code changes
-* Export genotyping plates to Vendors.
+* Export genotyping plates to vendors.
 * Fixes aerial imaging event processing for multi-spectral MicaSense when using ground control points.
 
 #### Persistent Database Requirements for upgrading from V1.10
