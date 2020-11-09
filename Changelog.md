@@ -1,3 +1,15 @@
+# V2.0
+
+### Major code changes
+* New storage mechanism for phenotypic values, offering greater speed and scalability across the system.
+
+#### Persistent Database Requirements for upgrading from V1.11. This will take a long time to run depending on the size of your database, so please use a screen session. Please backup your database prior to upgrading to V2.0.
+* Backup your database first by logging into where the database is running (e.g. `docker exec -it breedbase_db bash`) then create a backup to a file using `pg_dump -U postgres empty_fixture > breedbase_fixture_v1.sql`. Keep this backup safe!
+* Database patch: sgn/db/00132/AddNdExperimentPhenotypeBridge.pm
+* Database patch: sgn/db/00133/MigratePhenotypesToNdExperimentPhenotypeBridge.pm
+* Database patch: sgn/db/00134/UpdatePhenotypeJsonbTableMaterializedViewForNdExperimentPhenotypeBridge.pm
+* Database patch: sgn/db/00134/UpdateWizardMaterializedViewsForNdExperimentPhenotypeBridge.pm
+
 # V1.11
 
 ### Major code changes
