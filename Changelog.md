@@ -1,4 +1,4 @@
-# V2.0
+# V2.0.1
 
 ### Major code changes
 * New storage mechanism for phenotypic values, offering greater speed and scalability across the system.
