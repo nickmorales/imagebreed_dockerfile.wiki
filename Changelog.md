@@ -1,3 +1,12 @@
+# V2.1
+
+### Major code changes
+* High-density genotypic information can now store many millions of markers and genotypes. This was accomplished by separating data by chromosome.
+* Compute relationship matrix using high-throughput phenotypes and use in analyses.
+
+#### Persistent Database Requirements for upgrading from V2.0
+* None
+
 # V2.0
 - V2.0.1
 - V2.0.2
