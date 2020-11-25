@@ -4,7 +4,7 @@
 * Create or upload a sampling trial to define samples with greater flexibility.
 * The NIRS upload is now part of a generic high-dimensional phenotype upload workflow. High-dimensional phenotypes will also work for transcriptomics and metabolomics in the future. High-dimensional phenotypes can be uploaded for samples or other stocks in the database.
 
-#### Persistent Database Requirements for upgrading from V2.0
+#### Persistent Database Requirements for upgrading from V2.1
 * sgn/db/00132/AddHighDimPhenotypeProtocolCvterms.pm
 * sgn/db/00135/AddProtocolColumnToNdExperimentPhenotypeBridge.pm
 * sgn/db/00136/AddProtocoltoStoredNIRSRetroactively.pm
