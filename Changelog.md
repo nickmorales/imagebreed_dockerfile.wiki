@@ -1,4 +1,5 @@
 # V2.2
+- V2.2.1
 
 ### Major code changes
 * Create or upload a sampling trial to define samples with greater flexibility.
