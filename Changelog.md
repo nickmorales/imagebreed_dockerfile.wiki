@@ -2,7 +2,6 @@
 
 ### Major code changes
 * Drone imagery statistics/analytics for minimizing and simulating spatial environmental effects.
-* High-dimensional phenotypes (NIRS, Transcriptomics, Metabolomics) are further united.
 
 #### Persistent Database Requirements for upgrading from V2.2
 * None
