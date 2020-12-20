@@ -1,3 +1,12 @@
+# V2.4
+
+### Major code changes
+* Drone imagery statistics/analytics for minimizing and simulating spatial environmental effects.
+* High-dimensional phenotype upload for NIRS/Transcriptomics/Metabolomics.
+
+#### Persistent Database Requirements for upgrading from V2.3
+* sgn/db/00134/AddCrossTransactionRelatedCvterms.pm
+
 # V2.3
 
 ### Major code changes
