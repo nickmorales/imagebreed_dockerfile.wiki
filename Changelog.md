@@ -1,3 +1,14 @@
+# V3.0
+
+### Major code changes
+* ImageBreed is now running on Debian 10 instead of Debian 9.
+* Drone imagery statistics/analytics for minimizing and simulating spatial environmental effects.
+
+#### Persistent Database Requirements for upgrading from V2.4
+* sgn/db/00132/AddReleasedVarietyName.pm
+* sgn/db/00132/AddTraitCvterms.pm
+* Database SGNSTAT ontology update: sgn/ontology/cxgn_statistics.obo
+
 # V2.4
 
 ### Major code changes
