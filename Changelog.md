@@ -5,8 +5,8 @@
 * Drone imagery statistics/analytics for minimizing and simulating spatial environmental effects.
 
 #### Persistent Database Requirements for upgrading from V2.4
-* sgn/db/00132/AddReleasedVarietyName.pm
-* sgn/db/00132/AddTraitCvterms.pm
+* Database patch: sgn/db/00132/AddReleasedVarietyName.pm
+* Database patch: sgn/db/00132/AddTraitCvterms.pm
 * Database SGNSTAT ontology update: sgn/ontology/cxgn_statistics.obo
 
 # V2.4
@@ -16,7 +16,7 @@
 * High-dimensional phenotype upload for NIRS/Transcriptomics/Metabolomics.
 
 #### Persistent Database Requirements for upgrading from V2.3
-* sgn/db/00134/AddCrossTransactionRelatedCvterms.pm
+* Database patch: sgn/db/00134/AddCrossTransactionRelatedCvterms.pm
 
 # V2.3
 
@@ -34,9 +34,9 @@
 * The NIRS upload is now part of a generic high-dimensional phenotype upload workflow. High-dimensional phenotypes will also work for transcriptomics and metabolomics in the future. High-dimensional phenotypes can be uploaded for samples or other stocks in the database.
 
 #### Persistent Database Requirements for upgrading from V2.1
-* sgn/db/00132/AddHighDimPhenotypeProtocolCvterms.pm
-* sgn/db/00135/AddProtocolColumnToNdExperimentPhenotypeBridge.pm
-* sgn/db/00136/AddProtocoltoStoredNIRSRetroactively.pm
+* Database patch: sgn/db/00132/AddHighDimPhenotypeProtocolCvterms.pm
+* Database patch: sgn/db/00135/AddProtocolColumnToNdExperimentPhenotypeBridge.pm
+* Database patch: sgn/db/00136/AddProtocoltoStoredNIRSRetroactively.pm
 
 # V2.1
 
