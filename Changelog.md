@@ -1,3 +1,13 @@
+# V3.1
+
+### Major code changes
+* Traits assayed on stock detail page now working.
+* High-dimensional phenotype (NIRS, Transcriptomics, Metabolomics) download interface.
+* Drone imagery statistics/analytics for minimizing and simulating spatial environmental effects.
+
+#### Persistent Database Requirements for upgrading from V3.0
+* None
+
 # V3.0
 
 ### Major code changes
