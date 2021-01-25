@@ -1,3 +1,14 @@
+# V3.2
+
+### Major code changes
+* Genotypes can be uploaded (e.g. using VCF file) for mixed stock types (accessions, tissue samples, plots, etc).
+* Analytics protocols can be saved for Environment Simulation studies of Drone Imagery analyses.
+
+#### Persistent Database Requirements for upgrading from V3.1
+* Database patch: sgn/db/00134/AddIsPublicDataset.pm
+* Database patch: sgn/db/00135/UpdateWizardMaterializedViewsForGenoProtocols.pm
+* Database patch: sgn/db/00136/AddAnalyticsProtocolCvterms.pm
+
 # V3.1
 
 ### Major code changes
