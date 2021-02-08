@@ -3,7 +3,7 @@
 ### Major code changes
 * Improvements to Analytics protocols for Environment Simulation studies of Drone Imagery analyses.
 
-#### Persistent Database Requirements for upgrading from V3.1
+#### Persistent Database Requirements for upgrading from V3.2
 * None
 
 # V3.2
