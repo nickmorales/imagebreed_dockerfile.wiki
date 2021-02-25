@@ -1,3 +1,13 @@
+# V3.4
+
+### Major code changes
+* Drone imagery statistics/analytics for minimizing and simulating spatial environmental effects.
+
+#### Persistent Database Requirements for upgrading from V3.3
+* Database patch: sgn/db/00137/FixFieldbookImageCvterm.pm
+* Database TREAT ontology update: sgn/ontology/cxgn_plant_treatment.obo
+* Database ALF new ontology (trait ontology): sgn/ontology/Alfalfa.obo
+
 # V3.3
 
 ### Major code changes
