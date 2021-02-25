@@ -1,6 +1,7 @@
 # V3.4
 
 ### Major code changes
+* Greatly reduced size of Docker image.
 * Drone imagery statistics/analytics for minimizing and simulating spatial environmental effects.
 
 #### Persistent Database Requirements for upgrading from V3.3
