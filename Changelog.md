@@ -1,3 +1,13 @@
+# V3.5
+
+### Major code changes
+* OpenDroneMap orthophotomosaic support in progress.
+* Upload of additional cross properties.
+* Interactive mapping tool for specifying geo-coordinates of plots in the field.
+
+#### Persistent Database Requirements for upgrading from V3.4
+* Database patch: sgn/db/00138/AddCrossAdditionalInfoCvterm.pm
+
 # V3.4
 
 ### Major code changes
