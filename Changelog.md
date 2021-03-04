@@ -1,3 +1,11 @@
+# V3.6
+
+### Major code changes
+* OpenDroneMap orthophotomosaic support for MicaSense 5-channel images.
+
+#### Persistent Database Requirements for upgrading from V3.5
+* None
+
 # V3.5
 
 ### Major code changes
