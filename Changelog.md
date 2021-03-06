@@ -1,3 +1,12 @@
+# V3.7
+
+### Major code changes
+* OpenDroneMap orthophotomosaic support for MicaSense 5-channel images and color camera images.
+* Download relationship matrix from high-dimensional phenotype data (NIRS, Transcriptomics, Metabolomics).
+
+#### Persistent Database Requirements for upgrading from V3.6
+* None
+
 # V3.6
 
 ### Major code changes
