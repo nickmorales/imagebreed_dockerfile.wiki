@@ -1,6 +1,6 @@
-This repository helps you launch your own instance of Breedbase.
+This repository helps you launch your own instance of ImageBreed.
 
-Breedbase is a system for managing agricultural field experiments, phenotyping, genotyping, aerial imaging, and statistical analyses.
+ImageBreed is a system for managing agricultural field experiments, phenotyping, genotyping, aerial imaging, and statistical analyses.
 
 I currently manage [ImageBreed](https://imagebreed.org) for my research and as a demonstration of this deployment for the community.
 
