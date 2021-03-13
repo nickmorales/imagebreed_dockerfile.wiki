@@ -1,3 +1,14 @@
+# V3.8
+
+### Major code changes
+* Tools to store genomic sequence metadata.
+* Environmental simulation analytics improvements.
+
+#### Persistent Database Requirements for upgrading from V3.7
+* Database patch: sgn/db/00139/AddNdProtocolTerms.pm
+* Database patch: sgn/db/00139/AddSequenceMetadataTypes.pm
+* Database patch: sgn/db/00139/CreateFeaturepropJSONTable.pm
+
 # V3.7
 
 ### Major code changes
