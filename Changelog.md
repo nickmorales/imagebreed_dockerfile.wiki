@@ -1,3 +1,14 @@
+# V3.9
+
+### Major code changes
+* Better OpenDroneMap integration.
+* Environmental simulation analytics improvements.
+
+#### Persistent Database Requirements for upgrading from V3.8
+* Database patch: sgn/db/00140/AddAnalysisSingleMultiTrialCvterm.pm
+* Database patch: sgn/db/00140/AddDroneImageryODMRunningCvterm.pm
+* Database patch: sgn/db/00140/CreateProjectOwnerTable.pm
+
 # V3.8
 
 ### Major code changes
