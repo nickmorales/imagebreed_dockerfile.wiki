@@ -1,3 +1,12 @@
+# V3.10
+
+### Major code changes
+* Better OpenDroneMap integration.
+* Bulk upload of imaging events.
+
+#### Persistent Database Requirements for upgrading from V3.9
+* Database patch: sgn/db/00141/AddImagingEventBaseDateCvterm.pm
+
 # V3.9
 
 ### Major code changes
