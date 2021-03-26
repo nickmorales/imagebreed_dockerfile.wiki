@@ -1,3 +1,11 @@
+# V4.0
+
+### Major code changes
+* Database patches are run automatically on start up, making updating between releases easier (e.g. v4.0 to v4.1). Consult the `docker-compose.yml` to make sure `RUN_DB_PATCHES=TRUE` and the database parameters are provided in the environment.
+
+#### Persistent Database Requirements for upgrading from V3.10
+* Database patch: sgn/db/00140/AddVendorSubmissionIDProjectProp.pm
+
 # V3.10
 
 ### Major code changes
