@@ -1,3 +1,11 @@
+# V4.2
+
+### Major code changes
+* Bulk upload imaging events
+
+#### Persistent Database Requirements for upgrading from V4.1
+* None
+
 # V4.1
 
 ### Major code changes
