@@ -1,7 +1,7 @@
 # V4.3
 
 ### Major code changes
-* Bulk upload imaging events previously processed using ArcGIS. Allows bulk upload of GeoTiffs and GeoJSON files to define imaging events in the database automatically.
+* Bulk upload imaging events previously processed using ArcGIS. Allows bulk upload of GeoTiffs and GeoJSON files to define imaging events, define plot-polygons, excise plot-images, and extract plot-phenotypes into the database automatically.
 
 #### Persistent Database Requirements for upgrading from V4.2
 * Database patch: sgn/db/00142/AddImagingEventGeoParamCoordinatesCvterm.pm
