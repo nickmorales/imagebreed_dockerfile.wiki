@@ -1,3 +1,12 @@
+# V4.5
+
+### Major code changes
+* Removed 2GB limit when uploading imaging events either one at a time, in bulk, or in bulk with provided GeoJSON.
+* When uploading imaging events in bulk with GeoJSON files, an angle rotation can be supplied.
+
+#### Persistent Database Requirements for upgrading from V4.4
+* None
+
 # V4.4
 
 ### Major code changes
