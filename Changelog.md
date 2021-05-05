@@ -1,3 +1,11 @@
+# V4.7
+
+### Major code changes
+* Minor bug fixes
+
+#### Persistent Database Requirements for upgrading from V4.6
+* Database patch: sgn/db/00143/UpdatePhenotypeJSONbMaterializedViewTissueSampleFix.pm
+
 # V4.6
 
 ### Major code changes
