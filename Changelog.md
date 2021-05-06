@@ -1,3 +1,12 @@
+# V4.8
+
+### Major code changes
+* Fixes bug with OpenDroneMap stitching.
+* Minor cosmetic changes to ImageBreed skin.
+
+#### Persistent Database Requirements for upgrading from V4.7
+* Database patch: sgn/db/00143/UpdateMetadataMdImageTableCharacterLength.pm
+
 # V4.7
 
 ### Major code changes
