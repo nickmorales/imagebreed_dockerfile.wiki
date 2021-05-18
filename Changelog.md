@@ -1,3 +1,11 @@
+# V4.9
+
+### Major code changes
+* Drone imagery analytics with cross validation
+
+#### Persistent Database Requirements for upgrading from V4.8
+* Database patch: sgn/db/00144/FixMatviewsTable.pm
+
 # V4.8
 
 ### Major code changes
