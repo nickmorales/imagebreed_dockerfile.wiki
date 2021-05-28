@@ -1,3 +1,12 @@
+# V4.10
+
+### Major code changes
+* Drone imagery analytics
+
+#### Persistent Database Requirements for upgrading from V4.9
+* Database patch: sgn/db/00143/AddAdditionalInfoType.pm
+* Database patch: sgn/db/00144/AddMiscellaneousTrialType.pm
+
 # V4.9
 
 ### Major code changes
