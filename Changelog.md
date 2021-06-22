@@ -1,3 +1,19 @@
+# V5.0
+
+### Major code changes
+* Georeferencing aerial-image derived plot-polygons.
+* Catalog ordering of accessions.
+
+#### Persistent Database Requirements for upgrading from V4.11
+* Database patch: sgn/db/00145/AddCatalogRelatedCvterms.pm
+* Database patch: sgn/db/00145/AddOrderTables.pm
+* Database patch: sgn/db/00145/AddSpOrderPropertyCvAndCvterm.pm
+* Database patch: sgn/db/00145/AddVendorRole.pm
+* Database patch: sgn/db/00146/AddDroneRunResizeRatioCvterm.pm
+* Database patch: sgn/db/00146/AddGeoCoordinateParamPolygonsCvterm.pm
+* Database patch: sgn/db/00146/AddRotateKeepOriginalSizeCvterm.pm
+* Database patch: sgn/db/00146/UpdatePhenotypeMaterializedViewSpeed.pm
+
 # V4.11
 
 ### Major code changes
