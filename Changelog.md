@@ -1,3 +1,11 @@
+# V5.1
+
+### Major code changes
+* Fixes OpenDroneMap orthophoto saving.
+
+#### Persistent Database Requirements for upgrading from V5.0
+* None
+
 # V5.0
 
 ### Major code changes
