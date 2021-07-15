@@ -1,3 +1,13 @@
+# V5.2
+
+### Major code changes
+* Sequence metadata and genotype querying system.
+* Various bug fixes
+
+#### Persistent Database Requirements for upgrading from V5.1
+* Database patch: sgn/db/00147/CreateMaterializedMarkerview.pm
+* Database patch: sgn/db/00147/CreateMaterializedMarkerviewUpdated.pm
+
 # V5.1
 
 ### Major code changes
