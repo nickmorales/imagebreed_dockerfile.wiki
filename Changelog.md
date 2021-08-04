@@ -1,3 +1,13 @@
+# V5.3
+
+### Major code changes
+* Improved spatial analytics.
+* SSR genotyping data management.
+
+#### Persistent Database Requirements for upgrading from V5.2
+* Database patch: sgn/db/00148/AddPCRMarkerCvterms.pm
+* Database patch: sgn/db/00148/UpdatePhenotypeMaterializedViewGenotypingProjects.pm
+
 # V5.2
 
 ### Major code changes
