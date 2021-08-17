@@ -1,3 +1,11 @@
+# V5.4
+
+### Major code changes
+* Allow for multiple logins per user across different devices.
+
+#### Persistent Database Requirements for upgrading from V5.3
+* Database patch: sgn/db/00147/CreateSpTokenTable.pm
+
 # V5.3
 
 ### Major code changes
