@@ -1,3 +1,14 @@
+# V5.5
+
+### Major code changes
+* Interactive plot-polygon tool for aerial image processing.
+* Add subplots to a trial from trial detail page. Plants can be added to subplots.
+
+#### Persistent Database Requirements for upgrading from V5.4
+* Database patch: sgn/db/00150/AddPhenotypeAdditionalInfoCvterm.pm
+* Database patch: sgn/db/00150/CreateMaterializedMarkerviewUpdated2.pm
+* Database patch: sgn/db/00151/SaveChromosomeRankInNdProtocol.pm
+
 # V5.4
 
 ### Major code changes
