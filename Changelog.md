@@ -1,3 +1,13 @@
+# V5.6
+
+### Major code changes
+* Interactive plot-polygon tool for aerial image processing with polygon margin buffering.
+* Ability to change upper and lower threshold values.
+* Ability to change polygon margin buffering when extracting zonal statistics.
+
+#### Persistent Database Requirements for upgrading from V5.5
+* Database patch: sgn/db/00152/AddPlotPolygonMarginsPhenotypeCvterm.pm
+
 # V5.5
 
 ### Major code changes
