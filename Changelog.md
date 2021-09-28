@@ -1,3 +1,13 @@
+# V6.0
+
+### Major code changes
+* Interactive plot-polygon tool for aerial image processing with polygon margin buffering.
+* More spatial correction analyses.
+* Docker images are faster to update now.
+
+#### Persistent Database Requirements for upgrading from V5.6
+* Database patch: sgn/db/00153/SaveChromosomeRankInNdProtocolFix.pm
+
 # V5.6
 
 ### Major code changes
