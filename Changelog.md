@@ -1,3 +1,12 @@
+# V6.1
+
+### Major code changes
+* Better support for repeated measurements.
+* Interface to edit management factor details.
+
+#### Persistent Database Requirements for upgrading from V6.0
+* None
+
 # V6.0
 
 ### Major code changes
