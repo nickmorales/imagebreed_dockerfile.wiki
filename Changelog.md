@@ -1,3 +1,11 @@
+# V6.2
+
+### Major code changes
+* More aerial imagery analyses.
+
+#### Persistent Database Requirements for upgrading from V6.1
+* Database patch: sgn/db/00153/AddEntryNumberCvterm.pm
+
 # V6.1
 
 ### Major code changes
