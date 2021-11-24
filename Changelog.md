@@ -1,3 +1,11 @@
+# V6.3
+
+### Major code changes
+* Restrict maximum number of standard processes running at once.
+
+#### Persistent Database Requirements for upgrading from V6.2
+* None
+
 # V6.2
 
 ### Major code changes
