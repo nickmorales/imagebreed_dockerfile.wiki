@@ -2,12 +2,12 @@
 
 ### Major code changes
 * Includes Canopy Cover Canopeo algorithm (CCC) vegetation index.
-* Docker will run database patches or ontology updates on `docker-compose up -d` when `RUN_DB_PATCHES=TRUE` or `RUN_DB_ONTOLOGY_UPDATES=TRUE`, respectively, is set in the `docker-compose.yml`.
+* Docker can run database patches or ontology updates on `docker-compose up -d` when `RUN_DB_PATCHES=TRUE` or `RUN_DB_ONTOLOGY_XXX_UPDATES=TRUE`, respectively, is set in the `docker-compose.yml`.
 * High-dimensional phenotypes store additional "device_id" and "comments" for each recording.
 
 #### Persistent Database Requirements for upgrading from V6.3
-* Database patch: sgn/db/00154/AddCCCVegetationIndexCvterms.pm
-* Database ISOL ontology update: sgn/ontology/imagesol.obo
+* Database patch: `sgn/db/00154/AddCCCVegetationIndexCvterms.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+* Database ISOL ontology update: `sgn/ontology/imagesol.obo`. To apply this change, make sure to set `RUN_DB_ONTOLOGY_ISOL_UPDATES=TRUE` in the `docker-compose.yml` before starting the service.
 
 # V6.3
 
