@@ -4,7 +4,7 @@
 * BrAPI v2 Observations call is faster
 
 #### Persistent Database Requirements for upgrading from V7.0
-* Database patch: `sgn/db/00154/UpdatePhenotypeMaterializedViewAdditionalPhenotypeProps.pm.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+* Database patch: `sgn/db/00154/UpdatePhenotypeMaterializedViewAdditionalPhenotypeProps.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
 
 # V7.0
 
