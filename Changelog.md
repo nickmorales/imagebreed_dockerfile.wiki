@@ -1,3 +1,11 @@
+# V7.2
+
+### Major code changes
+* Interface changes, including [Buy ImageBreed a Coffee](https://www.buymeacoffee.com/imagebreed) link.
+
+#### Persistent Database Requirements for upgrading from V7.1
+* None
+
 # V7.1
 
 ### Major code changes
