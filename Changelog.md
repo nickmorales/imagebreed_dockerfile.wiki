@@ -1,3 +1,14 @@
+# V7.3
+
+### Major code changes
+* Upload an imaging event to many field trials at once (e.g. the orthophoto image contains many field trials in it).
+* Template an imaging event in the Standard Process for many field trials at once. During templating, upload a spreadsheet to assign polygon numbers to plot numbers of many field trials.
+* Visualize plot-image phenotype margins during Standard Process, and afterward can regenerate phenotypes for different margins.
+
+#### Persistent Database Requirements for upgrading from V7.2
+* Database patch: `sgn/db/00154/AddFamilyTypeCvterm.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+* Database patch: `sgn/db/00154/AddLinkedImagingEventCvterms.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+
 # V7.2
 
 ### Major code changes
