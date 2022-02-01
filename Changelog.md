@@ -1,3 +1,12 @@
+# V7.4
+
+### Major code changes
+* Fix dragging plot-polygon template with margins.
+* Prevent adding ontology terms to protected ontologies.
+
+#### Persistent Database Requirements for upgrading from V7.3
+* None
+
 # V7.3
 
 ### Major code changes
