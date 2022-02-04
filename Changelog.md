@@ -1,3 +1,15 @@
+# V7.5
+
+### Major code changes
+* Ground control points (GCPs) allow templating of many imaging events at once (e.g. the orthophoto image contains many field trials in it).
+* Drag GCP generated template. Fixed scaling issue of template and GCPs.
+* Data separation database patches.
+
+#### Persistent Database Requirements for upgrading from V7.2
+* Database patch: `sgn/db/00155/CreatePrivateCompanyTable.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+* Database patch: `sgn/db/00155/UpdatePhenotypeMaterializedViewPrivateCompany.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+* Database patch: `sgn/db/00156/AddPrivateCompanyMdImage.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+
 # V7.4
 
 ### Major code changes
