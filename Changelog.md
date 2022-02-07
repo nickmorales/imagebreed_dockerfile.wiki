@@ -1,3 +1,11 @@
+# V7.6
+
+### Major code changes
+* Allow brightening of image during standard process.
+
+#### Persistent Database Requirements for upgrading from V7.5
+* None
+
 # V7.5
 
 ### Major code changes
