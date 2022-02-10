@@ -1,3 +1,13 @@
+# V7.7
+
+### Major code changes
+* Drag GCP generated template. Fixed scaling issue of template and GCPs.
+
+#### Persistent Database Requirements for upgrading from V7.6
+* Database patch: `sgn/db/00155/AddFileMetadataJsonCvterm.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+* Database patch: `sgn/db/00156/AddPolygonTemplateMetadataCvterm.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+* Database patch: `sgn/db/00156/AddProjectTypeId.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+
 # V7.6
 
 ### Major code changes
