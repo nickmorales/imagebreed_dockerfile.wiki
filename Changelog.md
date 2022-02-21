@@ -1,3 +1,15 @@
+# V7.8
+
+### Major code changes
+* Save OpenDroneMap report and point cloud (.ply).
+* Upload stock relatedness (e.g. genomic relationships) data.
+
+#### Persistent Database Requirements for upgrading from V7.7
+* Database patch: `sgn/db/00157/CreateStockRelatednessTable.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+* Database patch: `sgn/db/00157/UpdateCompanyCity.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+* Database patch: `sgn/db/00158/AddStitchingReportandODMCvterms.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+* Database patch: `sgn/db/00158/UpdateStockRelatednessProject.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+
 # V7.7
 
 ### Major code changes
