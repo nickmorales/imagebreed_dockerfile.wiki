@@ -1,3 +1,11 @@
+# V7.9
+
+### Major code changes
+* Fixes bug on trial detail page.
+
+#### Persistent Database Requirements for upgrading from V7.8
+* None
+
 # V7.8
 
 ### Major code changes
