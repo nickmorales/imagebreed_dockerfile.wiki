@@ -2,7 +2,7 @@
 
 ### Major code changes
 * Data privacy settings for separating companies and users.
-* System now on Debian 11 (Bullseye).
+* Point cloud support.
 
 #### Persistent Database Requirements for upgrading from V7.9
 * Database patch: `sgn/db/00158/AddCompanyPrivateAccessCvterms.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
