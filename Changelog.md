@@ -1,3 +1,15 @@
+# V8.0
+
+### Major code changes
+* Data privacy settings for separating companies and users.
+* System now on Debian 11 (Bullseye).
+
+#### Persistent Database Requirements for upgrading from V7.9
+* Database patch: `sgn/db/00158/AddCompanyPrivateAccessCvterms.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+* Database patch: `sgn/db/00158/AddMoreStitchingReportandODMCvterms.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+* Database patch: `sgn/db/00159/AddCamelinaSativaOrganism.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+* Database patch: `sgn/db/00159/SaveDefaultCompanyUserAccess.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+
 # V7.9
 
 ### Major code changes
