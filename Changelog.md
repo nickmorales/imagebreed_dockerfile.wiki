@@ -1,3 +1,12 @@
+# V8.1
+
+### Major code changes
+* Fixes bug loading imaging vehicles.
+* Fixes bug with JS.
+
+#### Persistent Database Requirements for upgrading from V8.0
+* None
+
 # V8.0
 
 ### Major code changes
