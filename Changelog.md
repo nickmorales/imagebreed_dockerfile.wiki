@@ -1,3 +1,12 @@
+# V8.2
+
+### Major code changes
+* Downgraded R Sommer to 4.1.3 from 4.1.5 because spl2D differences.
+* Fixes bug with matview refreshing.
+
+#### Persistent Database Requirements for upgrading from V8.1
+* None
+
 # V8.1
 
 ### Major code changes
