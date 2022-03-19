@@ -1,3 +1,11 @@
+# V8.3
+
+### Major code changes
+* Parallelized GRM construction for debugging speed.
+
+#### Persistent Database Requirements for upgrading from V8.2
+* None
+
 # V8.2
 
 ### Major code changes
