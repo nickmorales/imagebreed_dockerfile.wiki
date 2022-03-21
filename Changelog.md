@@ -1,7 +1,8 @@
 # V8.3
 
 ### Major code changes
-* Parallelized GRM construction for debugging speed.
+* Fall back onto Debian 10, R 3.6.3, Sommer 4.1.3 because better Sommer 2DSpl results.
+* Parallelized GRM construction for speed.
 
 #### Persistent Database Requirements for upgrading from V8.2
 * None
