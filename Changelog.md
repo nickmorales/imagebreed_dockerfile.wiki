@@ -1,3 +1,12 @@
+# V8.4
+
+### Major code changes
+* Use GRM protocol in drone image analytics, with better GRM caching.
+* Better timing for running drone image standard processes.
+
+#### Persistent Database Requirements for upgrading from V8.3
+* If you have a `sgn_local.conf` mounted in the `docker-compose.yml`, add the following key value line into your `sgn_local.conf`: <br> `image_analysis_log    /home/production/archive/breedbase/image_analysis.log`
+
 # V8.3
 
 ### Major code changes
