@@ -1,3 +1,12 @@
+# V8.5
+
+### Major code changes
+* Fixes JS error on startup.
+* Faster GRM creation.
+
+#### Persistent Database Requirements for upgrading from V8.4
+* None
+
 # V8.4
 
 ### Major code changes
