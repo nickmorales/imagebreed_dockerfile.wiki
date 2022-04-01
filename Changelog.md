@@ -1,3 +1,14 @@
+# V8.6
+
+### Major code changes
+* Drone imagery analytics with better GRM support.
+* Change in genotype data dosage (DS) storage.
+
+#### Persistent Database Requirements for upgrading from V8.5
+* Database patch: `sgn/db/00157/AddTrialStatusCvterm.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+* Database patch: `sgn/db/00160/GenotypeDosageChange.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+* Database patch: `sgn/db/00160/AddGRMGenotypingProtocolCvterms.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+
 # V8.5
 
 ### Major code changes
