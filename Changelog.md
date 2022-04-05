@@ -1,3 +1,11 @@
+# V8.7
+
+### Major code changes
+* Save and share raw image captures for imaging event, alongside stitched orthophoto images.
+
+#### Persistent Database Requirements for upgrading from V8.6
+* Database patch: `sgn/db/00160/AddProjectTableTypeCvterms.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+
 # V8.6
 
 ### Major code changes
