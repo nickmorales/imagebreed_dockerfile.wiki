@@ -1,3 +1,11 @@
+# V8.8
+
+### Major code changes
+* Better field trial analyse for spatial 2DSpl corrections and random regression permanent environment (PE)
+
+#### Persistent Database Requirements for upgrading from V8.7
+* None
+
 # V8.7
 
 ### Major code changes
