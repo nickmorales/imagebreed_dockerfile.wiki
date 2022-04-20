@@ -1,3 +1,12 @@
+# V8.9
+
+### Major code changes
+* Save aerial imaging orthophoto type (OpenDroneMap, Pix4D, etc.)
+* Upload OpenDroneMap stacked image (.tif) for 5 bands
+
+#### Persistent Database Requirements for upgrading from V8.8
+* Database patch: `sgn/db/00161/AddDroneRunOrthophotoTypeCvterms.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+
 # V8.8
 
 ### Major code changes
