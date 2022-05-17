@@ -1,3 +1,11 @@
+# V8.10
+
+### Major code changes
+* Starting work on ground rover lidar data upload
+
+#### Persistent Database Requirements for upgrading from V8.9
+* Database patch: `sgn/db/00161/AddDroneRunGroundRoverCvterms.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+
 # V8.9
 
 ### Major code changes
