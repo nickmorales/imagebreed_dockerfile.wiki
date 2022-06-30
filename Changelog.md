@@ -1,3 +1,12 @@
+# V9.2
+
+### Major code changes
+* Better georeferenced plot-polygons from aerial imagery.
+* Showing georeferenced plot-polygons on trial detail page.
+
+#### Persistent Database Requirements for upgrading from V9.1
+* Database patch: `sgn/db/00162/AddGeoParamsGPSCvterms.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+
 # V9.1
 
 ### Major code changes
@@ -10,7 +19,7 @@
 
 ### Major code changes
 * Starting work on ground rover lidar data upload
-* Debian Bullseye, R4.2.0, PostgreSQL 14 environment
+* Debian Bullseye, R4.2.0, PostgreSQL 14 environment (REQUIRES RELOAD OF DATABASE. GOING FROM PostgreSQL 12 to 14.)
 
 #### Persistent Database Requirements for upgrading from V8.9
 * Database patch: `sgn/db/00161/AddDroneRunGroundRoverCvterms.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
