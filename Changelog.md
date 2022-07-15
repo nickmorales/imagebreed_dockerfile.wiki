@@ -1,3 +1,13 @@
+# V9.3
+
+### Major code changes
+* Better georeferenced plot-polygons from aerial imagery.
+
+#### Persistent Database Requirements for upgrading from V9.2
+* Database patch: `sgn/db/00160/AddTrialSoilDataCvterm.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+* Database patch: `sgn/db/00162/AddOriginallyUploadedGeoTIFFCvterms.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+* Database patch: `sgn/db/00162/AddSensoryTrialType.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+
 # V9.2
 
 ### Major code changes
