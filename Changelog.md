@@ -1,3 +1,13 @@
+# V9.4
+
+### Major code changes
+* Include facility indentifiers for genotyping plates.
+* Better metabolomics data upload
+
+#### Persistent Database Requirements for upgrading from V9.3
+* Database patch: `sgn/db/00161/AddFacilityIdentifierCvterm.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+* Database patch: `sgn/db/00163/UpdateSpPersonAdminField.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+
 # V9.3
 
 ### Major code changes
