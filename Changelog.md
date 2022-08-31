@@ -1,3 +1,12 @@
+# V9.5
+
+### Major code changes
+* Changes to genotyping project interface.
+* Can associate field trials to imaging event afterwards.
+
+#### Persistent Database Requirements for upgrading from V9.4
+* Database patch: `sgn/db/00162/AddGenotypingProjectCvterms.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+
 # V9.4
 
 ### Major code changes
