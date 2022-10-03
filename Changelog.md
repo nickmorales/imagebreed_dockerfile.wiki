@@ -1,3 +1,12 @@
+# V9.6
+
+### Major code changes
+* Move genotyping plates into genotyping projects
+* Can change dates of an imaging event
+
+#### Persistent Database Requirements for upgrading from V9.5
+* Database patch: `sgn/db/00164/UpdatePhenotypeMaterializedViewFixTimeTerms.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+
 # V9.5
 
 ### Major code changes
