@@ -1,3 +1,14 @@
+# V9.7
+
+### Major code changes
+* Upload of 10-channel aerial imagery, such as from MicaSense dual camera setup.
+* Upload of stitched orthomosaics (10-channel or 5-channel) as multi-band stacks from Agisoft.
+
+#### Persistent Database Requirements for upgrading from V9.6
+* Database patch: `sgn/db/00164/AddMicaSenseDoubleCameraProjectMdImageCvterms.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+* Database patch: `sgn/db/00164/AddRoverVehicleCvterms.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+* Database ISOL ontology update: `sgn/ontology/imagesol.obo`. To apply this change, make sure to set `RUN_DB_ONTOLOGY_ISOL_UPDATES=TRUE` in the `docker-compose.yml` before starting the service.
+
 # V9.6
 
 ### Major code changes
