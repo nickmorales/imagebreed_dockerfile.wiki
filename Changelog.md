@@ -1,3 +1,15 @@
+# V10.0
+
+### Major code changes
+* Upload and processing of EarthSense ground rover Lidar point clouds
+* Extraction of plot level point cloud phenotypes
+
+#### Persistent Database Requirements for upgrading from V9.7
+* Database patch: `sgn/db/00164/AddEarthSenseCollectionsCvterms.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+* Database patch: `sgn/db/00165/UpdateMaterializedViewTrialDesigns.pm`. To apply this change, make sure to set `RUN_DB_PATCHES=TRUE` in the `docker-compose.yml` before starting the service.
+* Database ISOL ontology update: `sgn/ontology/imagesol.obo`. To apply this change, make sure to set `RUN_DB_ONTOLOGY_ISOL_UPDATES=TRUE` in the `docker-compose.yml` before starting the service.
+* Database G2F ontology update: `sgn/ontology/G2F.obo`. To apply this change, make sure to set `RUN_DB_ONTOLOGY_G2F_UPDATES=TRUE` in the `docker-compose.yml` before starting the service.
+
 # V9.7
 
 ### Major code changes
